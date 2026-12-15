@@ -280,6 +280,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [KeepRule](https://keeprule.com) - Investment-discipline tool with curated principles from 26 investors and AI prompts for scenario analysis.
 - [GEOScore AI](https://geoscoreai.com/) - Free AI search visibility scanner that checks 11 GEO signals for ChatGPT, Perplexity, and Gemini visibility.
 - [DeepDNA](https://deepdna.ai) - AI-powered DNA analysis platform for personalized health, nutrition, and pharmacogenomic insights from consumer genetic data.
+- [ZaoWu](https://github.com/wqe1212/zaowu) - Open-source local-first desktop AI content workflow studio that keeps expert roles, review gates, and reject edges in plain-text .sop.json files and renders 1080p storyboard-preview cuts with local FFmpeg. #opensource
 
 ## Learning resources
 
